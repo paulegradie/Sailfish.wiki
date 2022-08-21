@@ -32,3 +32,5 @@ class Program : SailfishProgramBase
 ```
 
 When your dependencies are registered, they will be injected into test constructors that specify them. 
+
+https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test
