@@ -1,4 +1,4 @@
-In this step, we'll create a new console app project and register Sailfish. This guide uses Autofac 6. We're not currently supporting guidance for other DI solutions, however you are free to use whichever solution you prefer. However - Sailfish uses Autofac 6 internally, so using Autofac is recommended. If you register components _with_ Sailfish, you will need to use Autofac syntax.
+This page will describe how to create a new console app project and register Sailfish. This guide uses Autofac 6. We're not currently supporting guidance for other DI solutions, however you are free to use whichever solution you prefer. However - Sailfish uses Autofac 6 internally, so using Autofac is recommended. If you register components _with_ Sailfish, you will need to use Autofac syntax.
 
 ## Setting up the project
 
