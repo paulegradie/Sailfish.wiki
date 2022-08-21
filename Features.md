@@ -1,7 +1,3 @@
-
-
-# Features
-
 Sailfish provides two key features.
 
 ## Performance tracking
