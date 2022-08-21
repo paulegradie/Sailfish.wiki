@@ -1,5 +1,3 @@
-## Registering Test Dependencies
-
 Assuming you've created a console app with a `Program.cs`, we can add dependencies that can be injected into the Sailfish test constructors. This is an optional functionality - you don't have to register extra dependencies if your tests don't rely on them. 
 
 In your program.cs class, add a method override that will be passed to the sailfish run method:
