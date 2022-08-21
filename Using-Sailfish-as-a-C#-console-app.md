@@ -1,4 +1,4 @@
-# Using Sailfish as a console app - Part 1
+# Using Sailfish as a console app
 
 Sailfish can be used to create a console app where you can write performance tests. You can write simple performance tests with or without depdencies, tests that make API calls against an external server, or tests that make requests against a native service.
 
