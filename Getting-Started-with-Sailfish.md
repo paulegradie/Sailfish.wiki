@@ -1,5 +1,3 @@
-# Getting Started
-
 There are two ways to use sailfish:
 
 1. As a console app
