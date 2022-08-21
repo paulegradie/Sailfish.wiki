@@ -6,8 +6,7 @@ Create a new console app project. In `Program.cs` use the following code:
 
 ```csharp
 
-
-namespace MyProject.Tests.PerformanceTests
+namespace MyProject.Tests.Performance
 {
     class Program : SailfishProgramBase
     {
@@ -25,28 +24,7 @@ namespace MyProject.Tests.PerformanceTests
                 .Run(cliOptions);
         }
     }
-}
 
-namespace MyProject.Tests.PerformanceTests
-{
-    class Program : SailfishProgramBase
-    {
-        static async Task Main(string[] userRequestedTestNames)
-        {
-            await SailfishMain<Program>(userRequestedTestNames);
-        }
-
-        public override async Task OnExecuteAsync()
-        {
-            var cliOptions = AssembleRunRequest();
-            await ContainerConfiguration
-                .CompositionRoot()
-                .Resolve<SailfishExecution>()
-                .Run(cliOptions);
-        }
-    }
-    
-    
     public static class ContainerConfiguration
     {
         public static IContainer CompositionRoot()
