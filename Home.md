@@ -9,7 +9,7 @@ There are two ways to use sailfish:
 1. As a console app
 2. Via the IDE (VSTest)
 
-## As a Console App
+## [As a Console App](https://github.com/paulegradie/Sailfish/wiki/Using-Sailfish-as-a-C%23-console-app)
 
 Using Sailfish as a console app provides the greatest amount of flexibility for your performance tests. This approach allows you to register types with sailfish to provide injected dependencies in the Sailish performance test itself.
 
