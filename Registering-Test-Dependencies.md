@@ -4,7 +4,6 @@ In your program.cs class, add a method override that will be passed to the sailf
 
 
 ```csharp
-
 class Program : SailfishProgramBase
 {
     static async Task Main(string[] userRequestedTestNames)
@@ -33,4 +32,5 @@ class Program : SailfishProgramBase
 
 When your dependencies are registered, they will be injected into test constructors that specify them. 
 
-https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test
+ - [Previous - Writing your first Sailfish test](https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test)
+ - [Next - Extending Sailfish](https://github.com/paulegradie/Sailfish/wiki/Extending-Sailfish)
