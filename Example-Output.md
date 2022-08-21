@@ -1,8 +1,6 @@
-When Sailfish completes execution of performance tests, various outputs will be written to the output directory (set to your bin folder by default) as well as the console.
+By default, Sailfish emits a tracking file. You can provide attributes to direct sailfish to emit other file types as well. You may also provide your own implementation logic to direct Sailfish regarding outputs. See the [Extending Sailfish]() page to learn more about this.
 
-For example, you should see something similar to the following appear after the first run:
-
-
+By deafult, Sailfish writes to a tracking file to the console. For example, you should see something similar to the following appear after the first run:
 
 ```
 -----------------------------------
