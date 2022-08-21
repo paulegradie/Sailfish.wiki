@@ -9,7 +9,7 @@ There are two ways to use sailfish:
 
 Using Sailfish as a console app provides the greatest amount of flexibility for your performance tests. This approach allows you to register types with sailfish to provide injected dependencies in the Sailish performance test itself.
 
-For details on building a console app using Sailfish, you can follow [this guide]().
+For details on building a console app using Sailfish, you can follow [this guide](https://github.com/paulegradie/Sailfish/wiki/Using-Sailfish-as-a-C%23-console-app).
 
 
 ## Via VSTest
