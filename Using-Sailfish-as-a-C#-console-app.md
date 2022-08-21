@@ -13,7 +13,7 @@ Sailfish provides a default CLI that you can extend (in a limited way), which yo
 
 This guide will walk you through setting up your console app
 
- - [Part 1 - Creating `Program.cs`]()
+ - [Part 1 - Creating `Program.cs`](https://github.com/paulegradie/Sailfish/wiki/Creating-Program.cs)
  - [Part 2 - Registering Dependencies]()
- - [Part 3 - Writing your first Sailfish Test]()
+ - [Part 3 - Writing your first Sailfish Test](https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test)
  - [Part 4 - Extending Sailfish]()
