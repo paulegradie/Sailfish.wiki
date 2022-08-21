@@ -7,7 +7,3 @@ Naturally, most developers will wish to executes their performance tests in an I
 
 ### DemoConsoleApp
 If you're looking to run performance tests as part of your automated build and test pipeline, you can use use the `SailfishExecutor` in a console app that is easily invokable. The `DemoConsoleApp` demonstrates this functionality and also provides a simple command line interface using the `McMaster.Extensions.CommandLineUtils`, which is a neat simple way to provide CLI args.
-
-# Example output
-
-For an example of execution outputs, have a look at the [Console App demo project readme](https://github.com/paulegradie/Sailfish/tree/main/source/AsAConsoleApp), where performance results and statistical analyses are presented.
