@@ -10,4 +10,4 @@ If you're looking to run performance tests as part of your automated build and t
 
 # Example output
 
-For an example of execution outputs, have a look at the [Console App demo project readme](./source/AsAConsoleApp/README.md), where performance results and statistical analyses are presented.
+For an example of execution outputs, have a look at the [Console App demo project readme](https://github.com/paulegradie/Sailfish/tree/main/source/AsAConsoleApp), where performance results and statistical analyses are presented.
