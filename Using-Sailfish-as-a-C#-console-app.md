@@ -14,4 +14,4 @@ This guide will walk you through setting up your console app
  - [Part 1 - Creating `Program.cs`](https://github.com/paulegradie/Sailfish/wiki/Creating-Program.cs)
  - [Part 2 - Writing your first Sailfish Test](https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test)
  - [Part 3 - Registering Dependencies](https://github.com/paulegradie/Sailfish/wiki/Registering-Test-Dependencies)
- - [Part 4 - Extending Sailfish]()
+ - [Part 4 - Extending Sailfish](https://github.com/paulegradie/Sailfish/wiki/Extending-Sailfish)
