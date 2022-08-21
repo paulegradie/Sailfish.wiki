@@ -1,3 +1,3 @@
-# This the custom Footer
+### If this is the first page in the wiki you've encountered...
 
-Lots of useful information in the footer.
+Consider visiting the main page first, which will provide a project overview and explain how to navigate this guide.
