@@ -1,8 +1,3 @@
-This page provide a complete documentation of the features provided by Sailfish
-
-
-# How does it work?
-
 When you create a new test class, you provide attributes to:
  - The class - to tell the runner this is a Sailfish performance test
  - Helper Methods - to tell the runner to call certain methods before and after the main execution iterations
