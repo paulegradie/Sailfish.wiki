@@ -1,3 +1,3 @@
 ### If this is the first page in the wiki you've encountered...
 
-Consider visiting the main page first, which will provide a project overview and explain how to navigate this guide.
+Consider visiting the [main page](https://github.com/paulegradie/Sailfish/wiki) first, which will provide a project overview and explain how to navigate this guide.
