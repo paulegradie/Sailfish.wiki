@@ -65,4 +65,4 @@ Thats it! With this, you've create a CLI, you've registered all of the Sailfish 
 In the next section, we'll see how to register custom components with Sailfish's internal DI container.
 
  - [Previous - Using Sailfish as a Console App](https://github.com/paulegradie/Sailfish/wiki/Using-Sailfish-as-a-C%23-console-app)
- - [Next - Registering Test Dependencies](https://github.com/paulegradie/Sailfish/wiki/Registering-Test-Dependencies)
+ - [Next - Writing your first Sailfish Test](https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test)
