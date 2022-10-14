@@ -10,9 +10,9 @@ namespace MyProject.Tests.Performance;
 
 internal class Program : SailfishProgramBase
 {
-    public static async Task Main(string[] args)
+    public static async Task Main(string[] testNamesToFilterBy)
     {
-        await SailfishMain<Program>(args);
+        await SailfishMain<Program>(testNamesToFilterBy);
     }
 
     protected override IEnumerable<Type> SourceTypesProvider()
