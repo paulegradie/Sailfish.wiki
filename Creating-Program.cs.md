@@ -6,35 +6,25 @@ Create a new console app project. In `Program.cs` use the following code:
 
 ```csharp
 
-namespace MyProject.Tests.Performance
+namespace MyProject.Tests.Performance;
+
+internal class Program : SailfishProgramBase
 {
-    class Program : SailfishProgramBase
+    public static async Task Main(string[] args)
     {
-        static async Task Main(string[] userRequestedTestNames)
-        {
-            await SailfishMain<Program>(userRequestedTestNames);
-        }
-
-        public override async Task OnExecuteAsync()
-        {
-            var cliOptions = AssembleRunRequest();
-            await ContainerConfiguration
-                .CompositionRoot()
-                .Resolve<SailfishExecution>()
-                .Run(cliOptions);
-        }
+        await SailfishMain<Program>(args);
     }
 
-    public static class ContainerConfiguration
+    protected override IEnumerable<Type> SourceTypesProvider()
     {
-        public static IContainer CompositionRoot()
-        {
-            var builder = new ContainerBuilder();
-            builder.RegisterType<SailfishExecution>().AsSelf();
-            return builder.Build();
-        }
+       // provide types from the same assembly as your performance tests 
+       return new[] { GetType() }; 
     }
-    
+
+    protected override void RegisterWithSailfish(ContainerBuilder builder)
+    {
+       // register anything that you need to inject into your performance tests
+    }
 }
 ```
 
