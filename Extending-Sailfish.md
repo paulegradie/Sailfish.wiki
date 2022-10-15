@@ -38,7 +38,7 @@ You can use this effectively, for example, to change the output location for var
 
 ### Reading Structured file outputs
 
-Sailfish writes files in CSV and JSON (soon) format and therefore exposes CSV parsing contracts (used with CSV Helper).
+Sailfish writes files in CSV (writing to JSON is on the roadmap to be supported) format and therefore exposes CSV parsing contracts (used with CSV Helper).
 
 `[RoadMap Item]`: In near future versions, Sailfish will expose methods that will take a file path, instead of the file maps themselves.
 
@@ -55,7 +55,7 @@ Sailfish writes files in CSV and JSON (soon) format and therefore exposes CSV pa
 
 ## How do commands work? How would I implement one of these?
 
-Above are listed the various commands you can impelment handlers for. Commands are packets of information that get passed ot a handler (which specifies that command as a generic type argument. Below is the `BeforeAndAfterFileLocationCommand`, which is used to tell Sailfish where to look for tracking files.
+Above are listed the various commands you can implement handlers for. Commands are packets of information that get passed to a handler (which specifies that command as a generic type argument. Below is the `BeforeAndAfterFileLocationCommand`, which is used to tell Sailfish where to look for tracking files.
 
 ```csharp
 public class BeforeAndAfterFileLocationCommand : IRequest<BeforeAndAfterFileLocationResponse>
