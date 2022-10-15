@@ -11,16 +11,6 @@ class Program : SailfishProgramBase
         await SailfishMain<Program>(userRequestedTestNames);
     }
 
-    // this is used by the CLI 
-    public override async Task OnExecuteAsync()
-    {
-        var cliOptions = AssembleRunRequest();
-        await ContainerConfiguration
-            .CompositionRoot()
-            .Resolve<SailfishExecution>()
-            .Run(cliOptions, RegisterWithSailfish);
-    }
-
     // this will be called inside of Sailfish
     public override void RegisterWithSailfish(ContainerBuilder builder)
     {
@@ -31,6 +21,17 @@ class Program : SailfishProgramBase
 ```
 
 When your dependencies are registered, they will be injected into test constructors that specify them. 
+
+## Using the SailfishRunner static invocation
+
+If you're not using the SailfishProgramBase (which is only provided as a convenience for a quick start), then you can invoke Sailfish using
+
+```csharp
+var result = await SailfishRunner.Run(new RunSettings(), builder => ReigisterWithSailfish(builder), cancellationToken);
+```
+
+The `RegistrationCallback` method is a function you'll define that takes an autofac builder and registers various dependencies that you'll want to inject into your test's constructor. When using the `SailfishProgramBase`, you can override the callback defined in the base class and add your own registrations.
+
 
  - [Previous - Writing your first Sailfish test](https://github.com/paulegradie/Sailfish/wiki/Writing-your-first-Sailfish-Test)
  - [Next - Extending Sailfish](https://github.com/paulegradie/Sailfish/wiki/Extending-Sailfish)
