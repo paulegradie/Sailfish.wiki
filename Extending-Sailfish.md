@@ -46,6 +46,38 @@ public class BeforeAndAfterFileLocationResponse
     public IEnumerable<string> AfterFilePath { get; set; }
 }
 ```
+
+---
+`ReadInBeforeAndAfterDataCommand` / `ReadInBeforeAndAfterDataCommand`  [**Default handler implemented**]
+
+ - Used to convert file locations into `TestData` objects that can be passed to the analyzer functions
+ - May be used to bypass the need to download data when read data from cloud storage
+ - Registering an implementation of this will customize existing behaviour
+
+```csharp
+public class ReadInBeforeAndAfterDataCommand : IRequest<ReadInBeforeAndAfterDataResponse>
+{
+    public IEnumerable<string> BeforeFilePath { get; set; }
+    public IEnumerable<string> AfterFilePath { get; set; }
+    public OrderedDictionary<string, string> Tags { get; set; }
+    public OrderedDictionary<string, string> Args { get; set; }
+    public string BeforeTarget { get; set; }
+
+    public ReadInBeforeAndAfterDataCommand(
+        IEnumerable<string> beforeFilePath,
+        IEnumerable<string> afterFilePath,
+        string beforeTarget,
+        OrderedDictionary<string, string> tags,
+        OrderedDictionary<string, string> args)
+    {
+        BeforeFilePath = beforeFilePath;
+        AfterFilePath = afterFilePath;
+        BeforeTarget = beforeTarget;
+        Tags = tags;
+        Args = args;
+    }
+}
+```
 ---
 
 `NotifyOnTestResultCommand`
